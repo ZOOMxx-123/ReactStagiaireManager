@@ -1,0 +1,178 @@
+
+/*ZOOMxx css Pack*/
+
+body {
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  font-family: "Poppins", sans-serif;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  animation: darkMode 8s ease-in-out forwards;
+  animation-delay: 5s; 
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  letter-spacing: 2px;
+  color: #ffffff;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px #00c3ff;
+  animation: darkMode 8s ease-in-out forwards;
+  animation-delay: 5s;
+}
+
+@keyframes darkMode {
+  0% {
+    
+  }
+  100% {
+    background: linear-gradient(135deg, #1a0000, #330000);
+    color: #ff3333;
+  }
+}
+
+.formTache {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  gap: 10px;
+}
+
+.formTache input {
+  padding: 12px 20px;
+  border-radius: 8px;
+  border: none;
+  width: 60%;
+  font-size: 1rem;
+  outline: none;
+  background: rgba(255, 255, 255, 0.8);
+  color: #343434;
+  transition: 0.3s;
+}
+
+.formTache input:focus {
+  box-shadow: 0 0 10px #00e5ff;
+}
+
+.Ajouter {
+  background: linear-gradient(135deg, #00e5ff, #0072ff);
+  border: none;
+  border-radius: 8px;
+  color: white;
+  padding: 12px 18px;
+  font-weight: 600px;
+  transition: 0.3s;
+}
+
+.Ajouter:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #00e5ff;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  overflow: hidden;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+th, td {
+  padding: 12px 15px;
+  text-align: center;
+}
+
+th {
+  background-color: rgba(0, 0, 0, 0.3);
+  color: #00e5ff;
+  font-weight: 600;
+}
+
+td {
+  color: #fff;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+button {
+  border: none;
+  border-radius: 8px;
+  padding: 8px 12px;
+  margin: 3px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+.btn-fait {
+  background-color: #00ff9d;
+  color: #000;
+}
+.btn-fait:hover {
+  background-color: #00cc7a;
+  transform: scale(1.05);
+}
+
+.btn-annule {
+  background-color: #ff4e4e;
+  color: #fff;
+}
+.btn-annule:hover {
+  background-color: #e33c3c;
+  transform: scale(1.05);
+}
+
+.btn-supprime {
+  background-color: #333;
+  color: #fff;
+}
+.btn-supprime:hover {
+  background-color: #000;
+  transform: scale(1.05);
+}
+
+.btn-attente {
+  background-color: #aaa;
+  color: #222;
+}
+.btn-attente:hover {
+  transform: scale(1.05);
+}
+.btn-attente:disabled {
+  background-color: #555;
+  color: #999;
+  cursor: not-allowed;
+}
+
+
+.compteurs {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  background: rgba(0, 0, 0, 0.2);
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  animation: fadeIn 1s ease;
+}
+
+
+.compteurs p {
+  font-weight: 600px;
+  font-size: 15px;
+}
+
+.vert {
+  color: #00ff9d;
+}
+.rouge {
+  color: #ff4e4e;
+}
+
